@@ -1,0 +1,47 @@
+deal_name,company,contact_name,contact_email,deal_stage,deal_value_eur,create_date,close_date,deal_owner,industry
+Platform Migration,Spotify,Erik Lindqvist,erik.l@spotify.com,Closed Won,48000,2025-10-12,2025-12-18,Anna Kowalska,Media & Entertainment
+Data Pipeline Setup,Klarna,Sofia Bergström,sofia.b@klarna.com,Closed Won,35000,2025-09-05,2025-11-22,Anna Kowalska,Fintech
+API Integration,Bolt,Markus Tamm,markus.t@bolt.eu,Closed Won,22000,2025-11-03,2026-01-15,Tomek Nowak,Mobility
+Enterprise License,Wise,James Chen,james.c@wise.com,Closed Won,65000,2025-08-20,2025-11-10,Anna Kowalska,Fintech
+Analytics Dashboard,Vinted,Rūta Kazlauskaitė,ruta.k@vinted.com,Closed Won,28000,2025-12-01,2026-02-14,Tomek Nowak,E-commerce
+Security Audit Tool,Wolt,Mika Virtanen,mika.v@wolt.com,Closed Won,41000,2025-10-18,2026-01-08,Marta Wiśniewska,Delivery & Logistics
+ML Model Deployment,UiPath,Andrei Popescu,andrei.p@uipath.com,Closed Won,55000,2025-09-22,2025-12-05,Tomek Nowak,Automation
+Custom Reporting,Allegro,Piotr Zieliński,piotr.z@allegro.pl,Closed Won,19000,2025-11-15,2026-01-28,Marta Wiśniewska,E-commerce
+Cloud Migration,Revolut,Priya Sharma,priya.s@revolut.com,Closed Won,72000,2025-07-30,2025-10-20,Anna Kowalska,Fintech
+DevOps Tooling,Pipedrive,Katrin Kask,katrin.k@pipedrive.com,Closed Won,31000,2025-12-10,2026-03-01,Tomek Nowak,SaaS
+Workflow Automation,DocPlanner,Marek Kowalczyk,marek.k@docplanner.com,Closed Won,26000,2025-10-05,2025-12-19,Marta Wiśniewska,HealthTech
+Infrastructure Scaling,Delivery Hero,Hans Müller,hans.m@deliveryhero.com,Closed Won,58000,2025-08-14,2025-11-02,Anna Kowalska,Delivery & Logistics
+Compliance Platform,N26,Laura Fischer,laura.f@n26.com,Closed Won,44000,2025-11-20,2026-02-08,Tomek Nowak,Fintech
+Team Onboarding Suite,Personio,Julia Schmidt,julia.s@personio.de,Closed Won,33000,2025-09-10,2025-11-25,Marta Wiśniewska,HR Tech
+Data Warehouse,Zalando,Felix Wagner,felix.w@zalando.de,Closed Won,61000,2025-10-28,2026-01-20,Anna Kowalska,E-commerce
+Real-time Analytics,Skyscanner,Isla MacLeod,isla.m@skyscanner.net,Negotiation,38000,2026-01-15,,Tomek Nowak,Travel
+CI/CD Pipeline,Contentful,Thomas Berger,thomas.b@contentful.com,Negotiation,29000,2026-02-03,,Anna Kowalska,SaaS
+Monitoring Stack,SumUp,Marco Rossi,marco.r@sumup.com,Negotiation,47000,2026-01-28,,Marta Wiśniewska,Fintech
+AI Chatbot,Booksy,Kasia Lewandowska,kasia.l@booksy.com,Negotiation,24000,2026-03-05,,Tomek Nowak,SaaS
+Platform Redesign,Glovo,Carlos Martínez,carlos.m@glovo.com,Negotiation,52000,2026-02-18,,Anna Kowalska,Delivery & Logistics
+Search Optimization,Trivago,Nina Hoffmann,nina.h@trivago.com,Proposal,34000,2026-03-12,,Marta Wiśniewska,Travel
+Mobile SDK,Brainly,Jakub Wiśniewski,jakub.w@brainly.com,Proposal,21000,2026-03-20,,Tomek Nowak,EdTech
+Payment Integration,Mollie,Daan de Vries,daan.v@mollie.com,Proposal,43000,2026-02-25,,Anna Kowalska,Fintech
+Inventory System,About You,Lena Bauer,lena.b@aboutyou.com,Proposal,37000,2026-03-08,,Marta Wiśniewska,E-commerce
+Log Management,Mambu,Oana Dumitrescu,oana.d@mambu.com,Proposal,26000,2026-04-01,,Tomek Nowak,Fintech
+Testing Framework,Miro,Alexei Volkov,alexei.v@miro.com,Proposal,31000,2026-03-15,,Anna Kowalska,SaaS
+Auth Service,Photoroom,Claire Dubois,claire.d@photoroom.com,Qualified,28000,2026-04-10,,Marta Wiśniewska,AI
+Data Lake,Aiven,Jari Korhonen,jari.k@aiven.io,Qualified,54000,2026-04-05,,Anna Kowalska,Cloud Infrastructure
+ETL Pipeline,Packhelp,Michał Dąbrowski,michal.d@packhelp.com,Qualified,18000,2026-04-15,,Tomek Nowak,E-commerce
+Notification Service,MessageBird,Willem Jansen,willem.j@messagebird.com,Qualified,33000,2026-04-08,,Marta Wiśniewska,Communications
+Feature Flags,Productboard,Tomáš Novák,tomas.n@productboard.com,Qualified,22000,2026-04-18,,Anna Kowalska,SaaS
+API Gateway,Celonis,Markus Klein,markus.k@celonis.de,Qualified,46000,2026-04-12,,Tomek Nowak,Automation
+Microservices Migration,Typeform,Maria García,maria.g@typeform.com,Lead,39000,2026-04-22,,Anna Kowalska,SaaS
+Observability Platform,Trade Republic,Jan Schulz,jan.s@traderepublic.com,Lead,57000,2026-04-25,,Marta Wiśniewska,Fintech
+Cost Optimization,Taxfix,Petra Richter,petra.r@taxfix.de,Lead,25000,2026-05-01,,Tomek Nowak,Fintech
+Performance Testing,Pleo,Søren Andersen,soren.a@pleo.io,Lead,30000,2026-04-28,,Anna Kowalska,Fintech
+Access Control,Sennder,Florian Weber,florian.w@sennder.com,Lead,36000,2026-05-05,,Marta Wiśniewska,Logistics
+Backup Solution,Bitpanda,Lukas Steiner,lukas.s@bitpanda.com,Lead,20000,2026-05-08,,Tomek Nowak,Fintech
+Chat Integration,Freshworks,Ananya Patel,ananya.p@freshworks.com,Lost,32000,2025-09-15,2025-12-01,Anna Kowalska,SaaS
+Reporting Tool,GoCardless,Oliver Brown,oliver.b@gocardless.com,Lost,27000,2025-10-20,2026-01-10,Tomek Nowak,Fintech
+Deployment Automation,Tier,Moritz Hartmann,moritz.h@tier.app,Lost,41000,2025-11-08,2026-02-15,Marta Wiśniewska,Mobility
+SSO Integration,Forto,Li Wei,li.w@forto.com,Lost,23000,2025-12-05,2026-03-01,Anna Kowalska,Logistics
+Load Balancer,Omio,Stefan Krause,stefan.k@omio.com,Lost,35000,2026-01-10,2026-03-20,Tomek Nowak,Travel
+Queue System,Billie,Hannah Braun,hannah.b@billie.io,Lost,29000,2025-11-25,2026-02-28,Marta Wiśniewska,Fintech
+Caching Layer,Solarisbank,Niklas Eriksson,niklas.e@solarisbank.de,Lost,38000,2025-10-01,2026-01-05,Anna Kowalska,Fintech
+Service Mesh,Clark,David Neumann,david.n@clark.de,Lost,44000,2026-01-20,2026-04-10,Tomek Nowak,InsurTech
